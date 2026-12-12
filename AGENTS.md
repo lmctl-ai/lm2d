@@ -1,6 +1,8 @@
 # lm2d agent guide
 
-lm2d is a Java 21 SVG/Canvas/chart library compiled for the browser with TeaVM; the demo is generated under `target/demo/`. Start with `README.md`, then `src/`, `tests/` and `scripts/`.
+lm2d is a Java 21 SVG/Canvas/chart library compiled for the browser with TeaVM; the demo is generated under `target/demo/`.
+
+Start with [durable-memory/index.md](durable-memory/index.md) for project context, then open the chapters relevant to your task.
 
 ## Relationships
 
