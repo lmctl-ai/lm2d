@@ -2,6 +2,13 @@
 
 lm2d is a Java 21 SVG/Canvas/chart library compiled for the browser with TeaVM; the demo is generated under `target/demo/`. Start with `README.md`, then `src/`, `tests/` and `scripts/`.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lm2d
+depends_on: lmctl-ai/lmcode-java
+```
+
 ## Build and test
 
 - Needs Java 21, Maven, Node 24.15+, `lmcode-java` at the commit pinned in README.md installed in the local Maven repo, and the LMCode compiler `@lmctl-ai/lmctl` at the pinned version (`LMCODE_COMPILER_MODULE` must point at its `dist/dsl.js`).
